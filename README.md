@@ -13,6 +13,10 @@ Athar is an AI research agent by [BioVantageLab](https://biovantagelab.com). It
 runs in your terminal, works in your project folder, and helps you investigate
 questions, examine evidence and build on earlier work.
 
+<p align="center">
+  <img src="assets/athar-cli.gif" alt="Athar working on a real research example in the terminal" width="900">
+</p>
+
 Website: [biovantagelab.com](https://biovantagelab.com)
 
 This is a **preview** for Macs (Apple Silicon or Intel) with macOS 13 or newer,
